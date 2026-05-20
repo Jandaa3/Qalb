@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أعمال القلوب والتربية الروحية في الإسلام</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            font-family: 'Tahoma', 'Arial', sans-serif;
+            line-height: 2;
+            min-height: 100vh;
+            transition: background-color 0.3s;
+        }
+
+        /* Language-specific modifications handled via body classes */
+        body.lang-en {
+            font-family: 'Arial', sans-serif;
+        }
+
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #020617, #111827, #0f172a);
+            border-bottom: 1px solid #1e293b;
+            position: relative;
+        }
+
+        .lang-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px; /* Default for RTL */
+            background-color: #38bdf8;
+            color: #020617;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.2s;
+            z-index: 10;
+        }
+
+        body.lang-en .lang-btn {
+            left: auto;
+            right: 20px;
+        }
+
+        .lang-btn:hover {
+            background-color: #7dd3fc;
+            transform: scale(1.05);
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 25px;
+            color: #38bdf8;
+            line-height: 1.3;
+        }
+
+        .hero p {
+            max-width: 1000px;
+            margin: auto;
+            font-size: 22px;
+            color: #cbd5e1;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1300px;
+            margin: auto;
+            padding: 50px 0;
+        }
+
+        .section {
+            background: #111827;
+            margin-bottom: 45px;
+            padding: 45px;
+            border-radius: 20px;
+            border: 1px solid #1e293b;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .section h2 {
+            color: #22d3ee;
+            margin-bottom: 30px;
+            font-size: 38px;
+            line-height: 1.4;
+        }
+
+        .section h3 {
+            color: #7dd3fc;
+            margin-top: 35px;
+            margin-bottom: 18px;
+            font-size: 28px;
+            line-height: 1.4;
+        }
+
+        .section p {
+            margin-bottom: 22px;
+            color: #e2e8f0;
+            font-size: 20px;
+        }
+
+        ul {
+            margin: 20px 40px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .allah-name {
+            color: #facc15;
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(250, 204, 21, 0.4);
+        }
+
+        .quote {
+            background: #0f172a;
+            border-right: 5px solid #38bdf8;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 12px;
+            color: #cbd5e1;
+            font-size: 21px;
+        }
+
+        body.lang-en .quote {
+            border-right: none;
+            border-left: 5px solid #38bdf8;
+        }
+
+        .source {
+            background: #020617;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            border: 1px solid #334155;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            color: #94a3b8;
+            border-top: 1px solid #1e293b;
+            margin-top: 60px;
+        }
+
+        /* Utility classes to toggle visibility based on language */
+        .en-text {
+            display: none;
+        }
+
+        body.lang-en .ar-text {
+            display: none;
+        }
+
+        body.lang-en .en-text {
+            display: block;
+        }
+        
+        /* For inline or list-item display elements */
+        span.en-text, strong.en-text {
+            display: none;
+        }
+        body.lang-en span.en-text, body.lang-en strong.en-text {
+            display: inline;
+        }
+        li.en-text {
+            display: none;
+        }
+        body.lang-en li.en-text {
+            display: list-item;
+        }
+
+        @media(max-width:768px){
+            .hero h1{
+                font-size:36px;
+            }
+
+            .section{
+                padding:25px;
+            }
+
+            .section h2{
+                font-size:30px;
+            }
+
+            .section p, li{
+                font-size:18px;
+            }
+
+            .lang-btn {
+                position: static;
+                margin-bottom: 20px;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">English</button>
+        
+        <h1 class="ar-text">أعمال القلوب والتربية الروحية في الإسلام</h1>
+        <h1 class="en-text">Actions of the Hearts and Spiritual Cultivation in Islam</h1>
+        
+        <p class="ar-text">
+            دراسة معمقة في الإحسان والتزكية وأمراض القلوب والخشوع ومقامات العبودية،
+            مع تحليل نفسي وروحي يربط بين النصوص الإسلامية والواقع الإنساني الحديث.
+        </p>
+        <p class="en-text">
+            An in-depth study of Ihsan (excellence), Tazkiyah (purification of the soul), spiritual diseases of the heart, Khushu (humility/focus), and the stations of servitude, combining Islamic texts with modern human psychological analysis.
+        </p>
+    </header>
+
+    <main class="container">
+        <!-- Section 1 -->
+        <section class="section">
+            <h2 class="ar-text">ما معنى أعمال القلوب؟</h2>
+            <h2 class="en-text">What is the Meaning of 'Actions of the Hearts'?</h2>
+
+            <p class="ar-text">
+                أعمال القلوب هي العبادات الداخلية التي لا يراها الناس غالبًا، لكنها تمثل جوهر الإيمان الحقيقي.
+                فالإسلام لا يركز فقط على الأفعال الظاهرة مثل الصلاة والصيام، بل يهتم أيضًا بما يجري داخل النفس:
+                هل يصلي الإنسان بإخلاص؟ هل يتعامل مع الناس بتواضع؟ هل قلبه متعلق ب<span class="allah-name">الله</span> أم متعلق بالمدح والمال والشهوة؟
+            </p>
+            <p class="en-text">
+                Actions of the hearts are internal acts of worship that people usually cannot see, yet they represent the core of true faith. Islam does not merely focus on outward actions like prayer and fasting, but it also heavily emphasizes what transpires within the soul: Does a person pray with sincerity? Do they deal with people out of humility? Is their heart attached to <span class="allah-name">Allah</span>, or is it bound to praise, wealth, and worldly desires?
+            </p>
+
+            <p class="ar-text">
+                كثير من الناس قد يؤدون نفس العبادة، لكن الفرق الحقيقي يكون في الحالة القلبية.
+                شخص يصلي فقط كعادة يومية، وآخر يعيش أثناء الصلاة حالة حضور وخشوع ومحبة لله.
+                الظاهر متشابه، لكن القيمة الروحية مختلفة تمامًا.
+            </p>
+            <p class="en-text">
+                Many people may perform the exact same ritual, but the real distinction lies in the state of their hearts. One person might pray merely out of daily habit, while another lives a state of total presence, humility, and love for Allah during their prayer. Outwardly they look identical, but their spiritual value is entirely different.
+            </p>
+
+            <div class="quote ar-text">
+                قال النبي ﷺ:
+                «ألا وإن في الجسد مضغة إذا صلحت صلح الجسد كله وإذا فسدت فسد الجسد كله ألا وهي القلب».
+            </div>
+            <div class="quote en-text">
+                The Prophet ﷺ said: <br>
+                "Beware, in the body there is a piece of flesh; if it is sound, the whole body is sound, and if it is corrupt, the whole body is corrupt. Behold, it is the heart."
+            </div>
+
+            <p class="ar-text">
+                لهذا السبب كان علماء الإسلام يعتبرون إصلاح القلب أصل إصلاح الإنسان كله.
+                فالقلب هو مصدر القرارات والدوافع والرغبات، وإذا امتلأ بالكبر أو الحسد أو الرياء انعكس ذلك على كل حياة الإنسان.
+            </p>
+            <p class="en-text">
+                For this reason, Islamic scholars considered rectifying the heart to be the foundation of rectifying the entire human being. The heart is the ultimate source of decisions, motives, and desires; if it becomes filled with arrogance, envy, or hypocrisy, it will inevitably reflect upon the person's entire life.
+            </p>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="section">
+            <h2 class="ar-text">مرض الكبر وتحطيم النفس من الداخل</h2>
+            <h2 class="en-text">The Disease of Arrogance (Kibr) and Internal Self-Destruction</h2>
+
+            <p class="ar-text">
+                الكبر ليس مجرد التفاخر الظاهر، بل هو شعور داخلي بالتفوق يجعل الإنسان يحتقر الآخرين أو يرفض الحق.
+                وهذا المرض خطير لأنه يمنع صاحبه من رؤية عيوبه.
+            </p>
+            <p class="en-text">
+                Arrogance is not just outward boasting, but an internal feeling of superiority that leads a person to look down on others or reject the truth. This disease is highly dangerous because it prevents its harborer from recognizing their own flaws.
+            </p>
+
+            <div class="quote ar-text">
+                قال النبي ﷺ:
+                «لا يدخل الجنة من كان في قلبه مثقال ذرة من كبر».
+            </div>
+            <div class="quote en-text">
+                The Prophet ﷺ said: <br>
+                "He who has in his heart the weight of a mustard seed of arrogance shall not enter Paradise."
+            </div>
+
+            <h3 class="ar-text">كيف يظهر الكبر اليوم؟</h3>
+            <h3 class="en-text">How Does Arrogance Manifest Today?</h3>
+
+            <ul>
+                <li class="ar-text">التفاخر بالمظاهر والسيارات والمتابعين.</li>
+                <li class="en-text">Boasting about appearances, luxury cars, and social media followers.</li>
+                
+                <li class="ar-text">احتقار البسطاء أو الفقراء.</li>
+                <li class="en-text">Looking down upon simple or poor people.</li>
+                
+                <li class="ar-text">رفض الاعتراف بالخطأ.</li>
+                <li class="en-text">Refusing to admit mistakes.</li>
+                
+                <li class="ar-text">التكبر العلمي أو الديني.</li>
+                <li class="en-text">Intellectual or religious elitism and arrogance.</li>
+                
+                <li class="ar-text">صناعة صورة مزيفة على الإنترنت.</li>
+                <li class="en-text">Crafting a fake, glorified image on the internet.</li>
+            </ul>
+
+            <p class="ar-text">
+                مواقع التواصل الاجتماعي ضاعفت هذا المرض لأنها حولت حياة الناس إلى منافسة مستمرة على الصورة والمكانة.
+                الإنسان لم يعد يعيش فقط ليكون ناجحًا، بل ليبدو ناجحًا أمام الآخرين.
+            </p>
+            <p class="en-text">
+                Social media networks have amplified this disease because they have turned human lives into a continuous competition for validation and status. Man no longer lives simply to be successful, but rather to appear successful in front of others.
+            </p>
+
+            <h3 class="ar-text">العلاج العملي للكبر</h3>
+            <h3 class="en-text">Practical Remedies for Arrogance</h3>
+
+            <ul>
+                <li class="ar-text">تذكر ضعف الإنسان ونهايته.</li>
+                <li class="en-text">Remembering human weakness and our ultimate end.</li>
+                
+                <li class="ar-text">التدرب على قبول النقد.</li>
+                <li class="en-text">Training oneself to accept constructive criticism.</li>
+                
+                <li class="ar-text">خدمة الناس دون انتظار التقدير.</li>
+                <li class="en-text">Serving others without expecting appreciation or validation.</li>
+                
+                <li class="ar-text">الجلوس مع البسطاء والتعامل معهم باحترام.</li>
+                <li class="en-text">Sitting with simple people and treating them with utmost respect.</li>
+            </ul>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="section">
+            <h2 class="ar-text">الرياء وتحويل العبادة إلى صورة اجتماعية</h2>
+            <h2 class="en-text">Hypocrisy (Riyaa) and Turning Worship into a Social Image</h2>
+
+            <p class="ar-text">
+                الرياء هو أن يعمل الإنسان العمل الصالح ليحصل على إعجاب الناس لا رضا <span class="allah-name">الله</span>.
+                وهو من أخطر الأمراض الروحية لأنه يفسد نية العبادة نفسها.
+            </p>
+            <p class="en-text">
+                Riyaa (showing off) means performing a good deed to win the admiration of people rather than seeking the pleasure of <span class="allah-name">Allah</span>. It is one of the most dangerous spiritual ailments because it spoils the pure intention behind worship itself.
+            </p>
+
+            <div class="quote ar-text">
+                قال النبي ﷺ:
+                «أخوف ما أخاف عليكم الشرك الأصغر» قالوا: وما الشرك الأصغر؟ قال: «الرياء».
+            </div>
+            <div class="quote en-text">
+                The Prophet ﷺ said: <br>
+                "What I fear most for you is the lesser shirk (polytheism)." They asked: "What is the lesser shirk?" He replied: "Riyaa."
+            </div>
+
+            <p class="ar-text">
+                في العصر الرقمي أصبح الرياء أكثر تعقيدًا، لأن الإنسان يستطيع بسهولة أن يحول عباداته وأعماله الخيرية
+                إلى محتوى للحصول على الإعجابات والتقدير الاجتماعي.
+            </p>
+            <p class="en-text">
+                In the digital age, Riyaa has become far more complex, as an individual can easily transform their acts of worship and charitable deeds into curated content to accumulate likes and social approval.
+            </p>
+
+            <h3 class="ar-text">علامات الرياء</h3>
+            <h3 class="en-text">Signs of Riyaa</h3>
+
+            <ul>
+                <li class="ar-text">النشاط أمام الناس والكسل في الخفاء.</li>
+                <li class="en-text">Being energetic in public but lazy when alone.</li>
+                
+                <li class="ar-text">الحزن عند غياب المدح.</li>
+                <li class="en-text">Feeling discouraged or saddened when praise is absent.</li>
+                
+                <li class="ar-text">الاهتمام بالصورة أكثر من الحقيقة.</li>
+                <li class="en-text">Caring about public perception more than reality.</li>
+                
+                <li class="ar-text">الفرح المبالغ فيه بإعجاب الناس.</li>
+                <li class="en-text">An exaggerated joy in response to the admiration of others.</li>
+            </ul>
+
+            <h3 class="ar-text">طرق العلاج</h3>
+            <h3 class="en-text">Methods of Remedy</h3>
+
+            <ul>
+                <li class="ar-text">إخفاء بعض الأعمال الصالحة.</li>
+                <li class="en-text">Concealing certain good deeds completely from the public eye.</li>
+                
+                <li class="ar-text">الدعاء بالإخلاص.</li>
+                <li class="en-text">Constantly supplicating for sincerity (Ikhlas).</li>
+                
+                <li class="ar-text">تذكر أن الناس لا يملكون نفعًا ولا ضرًا.</li>
+                <li class="en-text">Remembering that people possess neither benefit nor harm for your soul.</li>
+                
+                <li class="ar-text">محاسبة النفس باستمرار.</li>
+                <li class="en-text">Engaging in continuous self-reckoning and accountability.</li>
+            </ul>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="section">
+            <h2 class="ar-text">سيكولوجية الخشوع في الصلاة</h2>
+            <h2 class="en-text">The Psychology of Khushu (Focus) in Prayer</h2>
+
+            <p class="ar-text">
+                الخشوع ليس مجرد حالة عاطفية مؤقتة، بل هو تركيز عميق وحضور للقلب أثناء العبادة.
+                لكن العقل الحديث أصبح مشتتًا بسبب الإدمان الرقمي وكثرة المعلومات والضغوط اليومية.
+            </p>
+            <p class="en-text">
+                Khushu is not merely a temporary emotional state, but a profound concentration and total presence of the heart during worship. However, the modern mind has become highly distracted due to digital addiction, information overload, and everyday stresses.
+            </p>
+
+            <p class="ar-text">
+                لذلك يدخل كثير من الناس الصلاة بينما عقولهم ما تزال مرتبطة بالهاتف والعمل والمشاكل اليومية.
+                فيتحول الجسد إلى مؤدٍ للحركات بينما القلب غائب.
+            </p>
+            <p class="en-text">
+                Consequently, many enter into prayer while their minds remain tethered to their smartphones, jobs, and daily struggles. The body becomes a mechanical performer of movements, while the heart is completely absent.
+            </p>
+
+            <h3 class="ar-text">أسباب السرحان في الصلاة</h3>
+            <h3 class="en-text">Causes of Distraction in Prayer</h3>
+
+            <ul>
+                <li class="ar-text">الإدمان على الهاتف والمحتوى السريع.</li>
+                <li class="en-text">Addiction to phones and fast-paced, short-form content.</li>
+                
+                <li class="ar-text">عدم فهم معاني الآيات.</li>
+                <li class="en-text">A lack of understanding of the meanings behind the verses recited.</li>
+                
+                <li class="ar-text">أداء الصلاة بشكل ميكانيكي.</li>
+                <li class="en-text">Performing prayer in a mechanical, rushed manner.</li>
+                
+                <li class="ar-text">الذنوب والغفلة.</li>
+                <li class="en-text">Sins and spiritual negligence (Ghaflah).</li>
+                
+                <li class="ar-text">الإجهاد النفسي.</li>
+                <li class="en-text">Mental and psychological exhaustion.</li>
+            </ul>
+
+            <h3 class="ar-text">كيف يتحقق الخشوع؟</h3>
+            <h3 class="en-text">How is Khushu Achieved?</h3>
+
+            <ul>
+                <li class="ar-text">تقليل المشتتات قبل الصلاة.</li>
+                <li class="en-text">Minimizing distractions well before starting the prayer.</li>
+                
+                <li class="ar-text">الصلاة ببطء وطمأنينة.</li>
+                <li class="en-text">Praying slowly and with deliberate tranquility (Tuma'ninah).</li>
+                
+                <li class="ar-text">فهم معاني القرآن.</li>
+                <li class="en-text">Contemplating and understanding the vocabulary of the Quran.</li>
+                
+                <li class="ar-text">استحضار الوقوف بين يدي <span class="allah-name">الله</span>.</li>
+                <li class="en-text">Evoking the awe of standing directly before <span class="allah-name">Allah</span>.</li>
+                
+                <li class="ar-text">التبكير للصلاة وعدم الاستعجال.</li>
+                <li class="en-text">Preparing early for prayer and refusing to rush.</li>
+            </ul>
+
+            <div class="quote ar-text">
+                قال <span class="allah-name">الله</span> تعالى: <br>
+                «قَدْ أَفْلَحَ الْمُؤْمِنُونَ • الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ».
+            </div>
+            <div class="quote en-text">
+                <span class="allah-name">Allah</span> the Almighty said: <br>
+                "Successful indeed are the believers: those who are humble in their prayers."
+            </div>
+        </section>
+
+        <!-- Section 5 -->
+        <section class="section">
+            <h2 class="ar-text">التوكل والرضا واليقين</h2>
+            <h2 class="en-text">Reliance (Tawakkul), Contentment (Rida), and Certainty (Yaqeen)</h2>
+
+            <h3 class="ar-text">التوكل</h3>
+            <h3 class="en-text">Tawakkul (Reliance)</h3>
+
+            <p class="ar-text">
+                التوكل لا يعني ترك الأسباب، بل يعني أن يعمل الإنسان بجد ثم يعتمد بقلبه على <span class="allah-name">الله</span>.
+                فالمؤمن يبذل جهده لكنه لا ينهار نفسيًا إذا لم تتحقق النتائج كما يريد.
+            </p>
+            <p class="en-text">
+                Tawakkul does not mean abandoning practical means; rather, it means that a person works hard utilizing all available resources, while their heart relies entirely upon <span class="allah-name">Allah</span>. A believer exerts effort but does not experience a psychological breakdown if the outcomes do not match their expectations.
+            </p>
+
+            <h3 class="ar-text">الرضا</h3>
+            <h3 class="en-text">Rida (Contentment)</h3>
+
+            <p class="ar-text">
+                الرضا لا يعني غياب الألم أو الحزن، بل يعني أن الإنسان لا يعترض على حكمة <span class="allah-name">الله</span>.
+                وهو من أعظم أسباب السلام الداخلي.
+            </p>
+            <p class="en-text">
+                Rida does not mean the absolute absence of pain or sadness; rather, it means that the human being does not object to or despair of the wisdom of <span class="allah-name">Allah</span>. It stands as one of the greatest pillars of inner peace.
+            </p>
+
+            <h3 class="ar-text">اليقين</h3>
+            <h3 class="en-text">Yaqeen (Certainty)</h3>
+
+            <p class="ar-text">
+                اليقين هو أن تتحول معاني الإيمان من مجرد معلومات ذهنية إلى حقائق حية داخل القلب.
+                وعندما يقوى اليقين يقل خوف الإنسان من المستقبل ومن فقدان الأشياء.
+            </p>
+            <p class="en-text">
+                Yaqeen is the transformation of the concepts of faith from mere intellectual information into living, breathing realities inside the heart. When certainty strengthens, a person's fear of the future and fear of losing worldly attachments diminishes drastically.
+            </p>
+        </section>
+
+        <!-- Section 6 -->
+        <section class="section">
+            <h2 class="ar-text">العلاقة بين الإيمان والصحة النفسية</h2>
+            <h2 class="en-text">The Link Between Faith and Mental Health</h2>
+
+            <p class="ar-text">
+                الإنسان المعاصر يعيش أزمة معنى حقيقية. فرغم التطور المادي الهائل ما زالت معدلات القلق والاكتئاب مرتفعة.
+                لأن الراحة النفسية لا تتحقق بالاستهلاك فقط، بل تحتاج إلى معنى وطمأنينة داخلية.
+            </p>
+            <p class="en-text">
+                Modern humanity suffers from an authentic crisis of meaning. Despite staggering material advancement, rates of anxiety and depression remain alarmingly elevated, because psychological comfort is not attained through consumption alone; it desperately requires purpose and internal serenity.
+            </p>
+
+            <ul>
+                <li class="ar-text">الذكر يمنح الطمأنينة.</li>
+                <li class="en-text">Remembrance (Dhikr) provides deep tranquility.</li>
+                
+                <li class="ar-text">التوبة تخفف الشعور بالذنب.</li>
+                <li class="en-text">Repentance (Tawbah) relieves the heavy burden of guilt.</li>
+                
+                <li class="ar-text">الإيمان بالقدر يقلل الخوف.</li>
+                <li class="en-text">Belief in divine destiny (Qadar) minimizes paralyzing fear.</li>
+                
+                <li class="ar-text">الصلاة تمنح الاستقرار النفسي.</li>
+                <li class="en-text">Prayer establishes stable psychological grounding.</li>
+                
+                <li class="ar-text">التوكل يخفف القلق المستقبلي.</li>
+                <li class="en-text">Reliance (Tawakkul) mitigates chronic anxiety about the future.</li>
+            </ul>
+
+            <div class="quote ar-text">
+                قال تعالى: <br>
+                «أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ».
+            </div>
+            <div class="quote en-text">
+                He said: <br>
+                "Verily, in the remembrance of Allah do hearts find rest."
+            </div>
+
+            <p class="ar-text">
+                ومع ذلك فالإسلام لا يرفض العلاج النفسي أو الطبي، بل يدعو إلى التوازن بين العلاج الروحي والعلاج المهني.
+            </p>
+            <p class="en-text">
+                Nonetheless, Islam does not reject psychiatric or conventional medical treatment; rather, it calls for a healthy equilibrium between spiritual healing and professional therapeutic intervention.
+            </p>
+        </section>
+
+        <!-- Section 7 -->
+        <section class="section">
+            <h2 class="ar-text">المراجع والمصادر</h2>
+            <h2 class="en-text">References and Sources</h2>
+
+            <div class="source">
+                <p><strong class="ar-text">القرآن الكريم</strong><strong class="en-text">The Holy Qur'an</strong></p>
+                <p class="ar-text">المصدر الأساسي في موضوع التزكية والإحسان وأعمال القلوب.</p>
+                <p class="en-text">The primary source regarding the themes of purification, Ihsan, and actions of the hearts.</p>
+            </div>
+
+            <div class="source">
+                <p><strong class="ar-text">كتب الحديث</strong><strong class="en-text">Books of Hadith</strong></p>
+                <ul>
+                    <li class="ar-text">صحيح البخاري.</li>
+                    <li class="en-text">Sahih al-Bukhari.</li>
+                    
+                    <li class="ar-text">صحيح مسلم.</li>
+                    <li class="en-text">Sahih Muslim.</li>
+                    
+                    <li class="ar-text">رياض الصالحين — الإمام النووي.</li>
+                    <li class="en-text">Riyadh as-Salihin — Imam al-Nawawi.</li>
+                </ul>
+            </div>
+
+            <div class="source">
+                <p><strong class="ar-text">كتب التزكية والسلوك</strong><strong class="en-text">Books of Tazkiyah and Conduct</strong></p>
+                <ul>
+                    <li class="ar-text">مدارج السالكين — ابن القيم.</li>
+                    <li class="en-text">Madarij al-Salikin — Ibn al-Qayyim.</li>
+                    
+                    <li class="ar-text">إغاثة اللهفان — ابن القيم.</li>
+                    <li class="en-text">Ighathat al-Lahfan — Ibn al-Qayyim.</li>
+                    
+                    <li class="ar-text">الوابل الصيب — ابن القيم.</li>
+                    <li class="en-text">Al-Wabil al-Sayyib — Ibn al-Qayyim.</li>
+                    
+                    <li class="ar-text">مختصر منهاج القاصدين — ابن قدامة.</li>
+                    <li class="en-text">Mukhtasar Minhaj al-Qasidin — Ibn Qudamah.</li>
+                    
+                    <li class="ar-text">إحياء علوم الدين — الغزالي.</li>
+                    <li class="en-text">Ihya Ulum al-Din — Al-Ghazali.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            <a href="https://www.instagram.com/_rayen__0/" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; text-decoration: none; font-size: 20px; font-weight: bold;">
+                Instagram: @_rayen__0
+            </a>
+        </p>
+    </footer>
+
+    <script>
+        function toggleLanguage() {
+            const body = document.body;
+            const btn = document.getElementById('langToggle');
+            
+            if (body.classList.contains('lang-en')) {
+                // Switch to Arabic
+                body.classList.remove('lang-en');
+                body.setAttribute('dir', 'rtl');
+                body.setAttribute('lang', 'ar');
+                btn.textContent = 'English';
+            } else {
+                // Switch to English
+                body.classList.add('lang-en');
+                body.setAttribute('dir', 'ltr');
+                body.setAttribute('lang', 'en');
+                btn.textContent = 'العربية';
+            }
+        }
+    </script>
+</body>
+</html>
